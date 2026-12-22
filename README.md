@@ -45,10 +45,10 @@ One tool for each operation of the [StudyScout API](https://www.joinstudyscout.c
 - **Your own video, for an ad test:** `createUpload`, `completeUpload`
 - **Results:** `getStudyResults`, `getStudyResultsSummary`, `getStudyResultsDetail`, `exportStudyCsv`, `listRecordings`, `getRecordingLinks`, `getMomentCommentLinks`, `listInterviews`, `getInterviewClipLinks`, `listUsabilitySessions`, `getUsabilitySessionLinks`
 
-## What still takes a person
+## What your agent can't do alone
 
 - Whoever holds the card pays the checkout link `createTopUp` returns, unless your agent can. No card details pass through the API.
-- A person at StudyScout reviews every study before it goes to the panel. No key can approve one.
+- StudyScout reviews every study before it goes to the panel. No key can approve one.
 
 ## Prices and terms
 
